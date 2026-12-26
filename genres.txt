@@ -116,7 +116,6 @@ tall tale
 optical illusion
 air traffic control
 competitive eating
-mountaineering
 point-and-click adventure
 dating sim
 fashion runway
@@ -159,7 +158,6 @@ antiques appraisal
 glassblowing
 volcanology
 museum audio guide
-night market
 dog show
 lighthouse keeping
 bomb disposal
@@ -172,9 +170,16 @@ speedrunning
 unboxing video
 pyrotechnics
 perpetual motion
-marine salvage
 obituary
 chronophotography
-beekeeping
 ghost tour
-orienteering
+heavy metal album art
+micronation
+escape room
+multi-level marketing
+pest control
+kamishibai
+neighborhood watch
+roller derby
+secondhand marketplace
+grimoire
