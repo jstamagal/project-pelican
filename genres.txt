@@ -134,14 +134,11 @@ roadside attraction
 tabletop wargame
 survival horror
 stage magic
-county fair
 superhero comic
-medical drama
 hagiography
 yokai folklore
 regency romance
 grand opera
-home renovation
 road movie
 slasher film
 body horror
@@ -168,8 +165,16 @@ lighthouse keeping
 bomb disposal
 witch trial
 cave diving
-miniature golf
-zookeeping
 campanology
 hostage negotiation
 sleeper train
+speedrunning
+unboxing video
+pyrotechnics
+perpetual motion
+marine salvage
+obituary
+chronophotography
+beekeeping
+ghost tour
+orienteering
