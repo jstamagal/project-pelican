@@ -4,10 +4,7 @@ gross-out
 roast
 cosmic horror
 film noir
-cyberpunk
-post-apocalyptic
 fairy tale
-gothic
 heist
 mythological
 urban legend
@@ -15,8 +12,6 @@ true crime
 nature documentary
 monster movie
 surrealist
-baroque
-brutalist
 age of sail
 roaring twenties
 cold war
@@ -193,3 +188,13 @@ sitcom
 air show
 topiary
 alpine rescue
+one-star review
+flat-pack assembly
+tax audit
+air guitar
+first contact
+training montage
+timeshare pitch
+crime scene cleanup
+genealogy
+hibernation
