@@ -32,12 +32,9 @@ tableau vivant
 wimmelbilder
 grand guignol
 biopunk
-raygun gothic
 mockumentary
 silent film
 weird west
-kitchen sink realism
-climate fiction
 illuminated manuscript
 botanical illustration
 carnival sideshow
@@ -46,10 +43,8 @@ tapestry
 knitting pattern
 cookbook recipe
 emergency broadcast
-underground comix
 sports manga
 police procedural
-paper engineering
 tattoo flash
 radio drama
 ukiyo-e
@@ -228,3 +223,13 @@ millinery
 stenography
 sheep shearing
 upholstery
+lion taming
+sign painting
+dumpster diving
+yodeling
+parkour
+gondoliering
+wedding planning
+debt collection
+ski jumping
+perfumery
