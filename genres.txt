@@ -5,20 +5,15 @@ cosmic horror
 film noir
 fairy tale
 heist
-mythological
 urban legend
 true crime
 nature documentary
 monster movie
 age of sail
 cold war
-bureaucratic
-tabloid
-scripture
 conspiracy theory
 mad science
 math nerd
-hacker culture
 retrocomputing
 impossible geometry
 feral
@@ -218,3 +213,13 @@ foley art
 cartoon physics
 semaphore
 ice harvesting
+sword swallowing
+lepidoptery
+cryptography
+laundromat
+bonsai
+mime
+fencing
+bodybuilding
+kinetic sculpture
+glaciology
