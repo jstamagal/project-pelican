@@ -10,6 +10,7 @@ import re
 import sys
 import unicodedata
 from difflib import SequenceMatcher
+from functools import lru_cache
 from pathlib import Path
 
 PREFIX = "Generate an SVG of "
@@ -28,6 +29,7 @@ NEAR_RULES = [(3, 0.6), (4, 0.5)]
 GENRE_RATIO = 0.85    # spelling similarity at which two genres are near repeats
 
 
+@lru_cache(maxsize=None)
 def words(text):
     """Lowercase words, without accents, punctuation, possessives or plural s."""
     text = unicodedata.normalize("NFKD", text.replace("\u2019", "'").casefold())
@@ -37,12 +39,17 @@ def words(text):
             for w in found]
 
 
+@lru_cache(maxsize=None)
+def distinctive(text):
+    return frozenset(words(text)) - COMMON
+
+
 def same_prompt(a, b):
     """"exact", "near" or None for two prompts."""
     wa, wb = words(a), words(b)
     if wa == wb:
         return "exact"
-    da, db = set(wa) - COMMON, set(wb) - COMMON
+    da, db = distinctive(a), distinctive(b)
     if da and da == db:
         return "near"
     shared = len(da & db)
@@ -88,6 +95,9 @@ def check(folder):
                 problems.append(f"BLANK LINE {name}:{n}")
             elif kind == "prompt" and not text.startswith(PREFIX):
                 problems.append(f"BAD START {name}:{n} must start with {PREFIX!r}: {text}")
+        if kind == "prompt":
+            problems += [f"GLUED LINE {name}:{n} holds more than one prompt: {text}"
+                         for name, n, text in live + cooked if text.count(PREFIX.strip()) > 1]
         live = [x for x in live if x[2]]
         cooked = [x for x in cooked if x[2]]
         same = same_prompt if kind == "prompt" else same_genre

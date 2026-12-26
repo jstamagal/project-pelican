@@ -73,6 +73,11 @@ class Lists(unittest.TestCase):
         self.assertEqual(len(problems), 1)
         self.assertIn("STRAY FILE cooked.txt", problems[0])
 
+    def test_two_prompts_on_one_line_fail(self):
+        glued = PREFIX + "a pelican on Mars" + PREFIX + "a walrus conducting opera\n"
+        self.assertIn("GLUED LINE", self.check(glued)[0])
+        self.assertIn("GLUED LINE", self.check(PREFIX + "a newt\n", cooked=glued)[0])
+
     def test_broken_lists_fail(self):
         self.assertTrue(self.check(""))
         self.assertTrue(self.check(PREFIX + "a pelican on Mars\n\n"))

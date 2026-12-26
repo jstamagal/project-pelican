@@ -11,15 +11,16 @@ Work in `/home/ronald_rump/project-pelican`. Each run swaps out the dullest prom
 
 ## Do in order
 
-1. Run `git status`. If the last run left changes to these four files uncommitted or unpushed, commit and push them as described under Git.
-2. Run `make test`. If it fails, fix every line it reports before going on. For a repeat, rewrite the weaker live line into a different idea.
-3. Read all of `single-line-prompts.txt` and `genres.txt`, and the cooked files if they exist.
-4. Move the 20 lowest effort, least interesting, most boring prompts from `single-line-prompts.txt` to the end of `cooked-prompts.txt`. Create the file if it is missing.
-5. Move the 5 lowest effort, least interesting, most boring genres from `genres.txt` to the end of `cooked-genres.txt`. Create the file if it is missing.
-6. Add 10 new genres to `genres.txt`. Keep it fresh: nothing that is already live or cooked.
-7. Add 50 new, unique prompts to `single-line-prompts.txt`. Each one needs its own idea. An old prompt reworded, or with one detail swapped, is a repeat, even if the test misses it.
-8. Run `make test` again. Rewrite any new line it reports, and repeat until it passes. Do not edit the tests or the Makefile to get a pass.
-9. Commit and push.
+1. Run `git status`. If a cut-off run left changes to these four files, run `make run-check` to see what is missing, finish that run from there (steps 5 to 10), and stop. If commits are only unpushed, push them and go on.
+2. Read all of `single-line-prompts.txt` and `genres.txt`, and the cooked files if they exist. They are too big for one read: keep reading from where the output stops until you reach the last line.
+3. Run `make test`.
+4. If it fails, fix every line it reports before going on. For a repeat, rewrite the weaker live line into a different idea.
+5. Move the 20 lowest effort, least interesting, most boring prompts from `single-line-prompts.txt` to the end of `cooked-prompts.txt`. Create the file if it is missing.
+6. Move the 5 lowest effort, least interesting, most boring genres from `genres.txt` to the end of `cooked-genres.txt`. Create the file if it is missing.
+7. Add 10 new genres to `genres.txt`. Keep it fresh: nothing that is already live or cooked.
+8. Add 50 new, unique prompts to `single-line-prompts.txt`. Draw on many different genres from `genres.txt`, the 10 new ones included. Each prompt needs its own idea. An old prompt reworded, or with one detail swapped, is a repeat, even if the test misses it.
+9. Run `make test` and `make run-check`. Fix what they report, and repeat until both pass. Do not edit the tests or the Makefile to get a pass.
+10. Commit and push.
 
 ## Git
 
