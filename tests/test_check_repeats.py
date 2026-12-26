@@ -50,13 +50,15 @@ class SameGenre(unittest.TestCase):
 
 
 class Lists(unittest.TestCase):
-    def check(self, prompts, genres="gothic\n", cooked=None):
+    def check(self, prompts, genres="gothic\n", cooked=None, stray=None):
         with tempfile.TemporaryDirectory() as tmp:
             folder = Path(tmp)
             (folder / "single-line-prompts.txt").write_text(prompts)
             (folder / "genres.txt").write_text(genres)
             if cooked is not None:
                 (folder / "cooked-prompts.txt").write_text(cooked)
+            if stray is not None:
+                (folder / stray).write_text("")
             return check(folder)
 
     def test_clean_lists_pass(self):
@@ -65,6 +67,11 @@ class Lists(unittest.TestCase):
     def test_retired_prompt_cannot_come_back(self):
         line = PREFIX + "a pelican on Mars\n"
         self.assertIn("cooked-prompts.txt:1", self.check(line, cooked=line)[0])
+
+    def test_stray_list_fails_even_when_empty(self):
+        problems = self.check(PREFIX + "a pelican on Mars\n", stray="cooked.txt")
+        self.assertEqual(len(problems), 1)
+        self.assertIn("STRAY FILE cooked.txt", problems[0])
 
     def test_broken_lists_fail(self):
         self.assertTrue(self.check(""))

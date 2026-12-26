@@ -3,6 +3,7 @@
 
 Compares every line of single-line-prompts.txt and genres.txt with every other
 line in its file, and with the retired lines in the matching cooked file.
+Also fails on any other .txt file in the folder, such as a misnamed cooked list.
 Usage: check_repeats.py [folder]    (default: the project folder)
 """
 import re
@@ -70,7 +71,9 @@ def read(path):
 
 def check(folder):
     """Every problem in the lists of `folder`, as printable strings."""
-    problems = []
+    known = {name for live, cooked, _ in FILES for name in (live, cooked)}
+    problems = [f"STRAY FILE {path.name}: not one of {', '.join(sorted(known))}"
+                for path in sorted(folder.glob("*.txt")) if path.name not in known]
     for live_name, cooked_name, kind in FILES:
         live_path, cooked_path = folder / live_name, folder / cooked_name
         if not live_path.exists():
