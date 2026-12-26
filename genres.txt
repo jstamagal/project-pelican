@@ -42,12 +42,8 @@ existential
 nihilist
 stoic
 zen
-metaphysical
-paradoxical
 recursive
 self-referential
-dreamlike
-ritualistic
 bureaucratic
 legalese
 technical manual
@@ -65,7 +61,6 @@ retrocomputing
 glitch
 ai self-aware
 impossible geometry
-melancholy
 paranoid
 feral
 cursed
@@ -128,3 +123,13 @@ game show
 auction catalog
 nautical chart
 claymation
+bestiary
+commedia dell'arte
+vaudeville
+pro wrestling
+disaster movie
+self-help
+scrimshaw
+cyanotype
+seed catalog
+vaporwave

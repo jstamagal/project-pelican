@@ -28,3 +28,8 @@ satirical
 parody
 wholesome
 grandiose
+dreamlike
+paradoxical
+metaphysical
+ritualistic
+melancholy
