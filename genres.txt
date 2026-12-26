@@ -11,13 +11,11 @@ urban legend
 true crime
 nature documentary
 monster movie
-surrealist
 age of sail
 roaring twenties
 cold war
 space race
 bureaucratic
-propaganda
 tabloid
 scripture
 conspiracy theory
@@ -25,7 +23,6 @@ mad science
 math nerd
 hacker culture
 retrocomputing
-glitch
 ai self-aware
 impossible geometry
 feral
@@ -38,7 +35,6 @@ courtroom drama
 sea shanty
 liminal space
 dieselpunk
-art nouveau
 penny dreadful
 giallo
 whodunnit
@@ -87,7 +83,6 @@ self-help
 scrimshaw
 cyanotype
 seed catalog
-vaporwave
 chindogu
 tokusatsu
 folk horror
@@ -198,3 +193,13 @@ timeshare pitch
 crime scene cleanup
 genealogy
 hibernation
+driving school
+ventriloquism
+lumberjack sports
+sandcastle contest
+pigeon racing
+dentistry
+public access television
+locksmithing
+fortune telling
+clown college
