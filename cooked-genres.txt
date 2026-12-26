@@ -13,3 +13,8 @@ melodrama
 soap opera
 folk tale
 epic poem
+absurd
+deadpan
+slapstick
+wordplay
+innuendo
