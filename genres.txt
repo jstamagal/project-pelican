@@ -1,5 +1,4 @@
 4th wall breaking
-history nerd
 gallows humor
 gross-out
 roast
@@ -49,8 +48,6 @@ scripture
 conspiracy theory
 mad science
 math nerd
-physics nerd
-biology nerd
 engineering blueprint
 hacker culture
 retrocomputing
@@ -102,8 +99,6 @@ underground comix
 sports manga
 police procedural
 oral history
-architectural rendering
-travel brochure
 diorama
 paper engineering
 tattoo flash
@@ -138,3 +133,13 @@ found footage
 wayfinding signage
 nuclear semiotics
 demoscene
+dada
+alchemy
+trompe-l'oeil
+insurance claim
+etiquette guide
+tall tale
+optical illusion
+air traffic control
+competitive eating
+mountaineering
