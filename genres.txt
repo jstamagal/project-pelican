@@ -1,4 +1,3 @@
-4th wall breaking
 gallows humor
 gross-out
 roast
@@ -21,7 +20,6 @@ mad science
 math nerd
 hacker culture
 retrocomputing
-ai self-aware
 impossible geometry
 feral
 heraldry
@@ -123,7 +121,6 @@ grand opera
 road movie
 slasher film
 body horror
-reality television
 taxidermy
 cryptozoology
 art restoration
@@ -206,10 +203,18 @@ diplomatic summit
 veterinary clinic
 couples therapy
 fine dining
-plumbing
 customs inspection
-kindergarten
 wine tasting
 pawnshop
 emergency dispatch
 fishmongery
+piano tuning
+storm chasing
+philately
+type specimen
+figure skating
+dog grooming
+foley art
+cartoon physics
+semaphore
+ice harvesting
