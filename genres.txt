@@ -16,7 +16,6 @@ true crime
 nature documentary
 monster movie
 surrealist
-art deco
 baroque
 brutalist
 age of sail
@@ -42,7 +41,6 @@ solarpunk
 afrofuturism
 infomercial
 courtroom drama
-cottagecore
 sea shanty
 liminal space
 dieselpunk
@@ -57,14 +55,12 @@ wimmelbilder
 grand guignol
 biopunk
 raygun gothic
-tropical gothic
 mockumentary
 silent film
 weird west
 kitchen sink realism
 climate fiction
 illuminated manuscript
-risograph print
 botanical illustration
 carnival sideshow
 puppet theater
@@ -72,7 +68,6 @@ tapestry
 knitting pattern
 cookbook recipe
 emergency broadcast
-haiku
 underground comix
 sports manga
 police procedural
@@ -183,3 +178,13 @@ neighborhood watch
 roller derby
 secondhand marketplace
 grimoire
+exorcism
+extreme couponing
+theme park
+lost media
+smokejumping
+quality assurance
+sheepdog trials
+karaoke night
+baggage handling
+cheesemaking
