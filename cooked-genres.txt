@@ -63,3 +63,8 @@ high fantasy
 space opera
 pop art
 classical antiquity
+existential
+nihilist
+zen
+recursive
+cursed

@@ -23,10 +23,6 @@ age of sail
 roaring twenties
 cold war
 space race
-existential
-nihilist
-zen
-recursive
 bureaucratic
 technical manual
 propaganda
@@ -41,7 +37,6 @@ glitch
 ai self-aware
 impossible geometry
 feral
-cursed
 heraldry
 kaiju
 solarpunk
@@ -163,3 +158,13 @@ workplace safety
 parliamentary procedure
 pirate radio
 demolition derby
+numbers station
+homeowners association
+bog archaeology
+falconry
+mycology
+antiques appraisal
+glassblowing
+volcanology
+museum audio guide
+night market
