@@ -23,15 +23,11 @@ cubist
 surrealist
 art deco
 pop art
-psychedelic
 baroque
-maximalist
 brutalist
 cave painting
 bronze age
 classical antiquity
-medieval
-renaissance
 age of sail
 victorian
 industrial revolution
@@ -61,7 +57,6 @@ retrocomputing
 glitch
 ai self-aware
 impossible geometry
-paranoid
 feral
 cursed
 sports commentary
@@ -133,3 +128,13 @@ scrimshaw
 cyanotype
 seed catalog
 vaporwave
+chindogu
+tokusatsu
+folk horror
+speculative evolution
+horology
+numismatics
+found footage
+wayfinding signage
+nuclear semiotics
+demoscene
