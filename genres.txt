@@ -1,9 +1,6 @@
 absurd
-abstract
 meta
-funny
 vulgar
-weird
 in your face
 4th wall breaking
 history nerd
@@ -88,7 +85,6 @@ retrocomputing
 glitch
 ai self-aware
 impossible geometry
-unsettling
 wholesome
 menacing
 melancholy
@@ -97,4 +93,13 @@ paranoid
 grandiose
 feral
 cursed
-memeing
+sports commentary
+heraldry
+kaiju
+solarpunk
+afrofuturism
+infomercial
+courtroom drama
+cottagecore
+sea shanty
+liminal space

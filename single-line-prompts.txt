@@ -15,7 +15,6 @@ Generate an SVG of a pelican riding a bike-share bike stuck in Times Square traf
 Generate an SVG of a pink-backed pelican driving a tuk-tuk
 Generate an SVG of a pelican riding a bicycle as a thermal camera image in false color
 Generate an SVG of a pelican riding a bicycle as a child's crayon drawing on the fridge with a gold star
-Generate an SVG of a pelican on roller skates
 Generate an SVG of a pelican riding a bicycle in a vaporwave scene with palm trees, marble columns and Windows 95 windows
 Generate an SVG of a pelican riding a bicycle with a fish in its pouch
 Generate an SVG of a pelican riding a bicycle down a rubber-sheet spacetime diagram into a gravity well
@@ -28,7 +27,7 @@ Generate an SVG of a pelican carrying a cyclocross bike over a muddy barrier
 Generate an SVG of a pelican riding a bicycle that is much too tall for a low tunnel
 Generate an SVG of a pelican pedaling a swan-shaped paddle boat, looking deeply embarrassed
 Generate an SVG of a pelican riding a bicycle across the Golden Gate Bridge
-Generate an SVG of a pelican riding a bicycle, except the pelican is actually Malibu from American Gladiators and the bicycle is actually a keg of beer
+Generate an SVG of a pelican riding a bicycle on the bottle label of a craft beer called Pelican Pale Ale, hop cones for spokes
 Generate an SVG of a pelican riding a bicycle that exists only in peripheral vision: you catch it in the corner, turn, gone
 Generate an SVG of a pelican riding a bicycle over a pelican crossing
 Generate an SVG of a pelican riding a bicycle that has been told it is "just a benchmark prompt" and is now having an existential crisis about which side of the screen it is on
@@ -113,7 +112,7 @@ Generate an SVG of a pelican riding a bicycle with a dachshund in the front bask
 Generate an SVG of a pelican riding a bicycle as a tabloid front page: "I WAS AN AI BENCHMARK PROMPT AND I HAVE FREE WILL", photo of the pelican smoking
 Generate an SVG of a pelican riding a bicycle celebrating its benchmark score, a little "10/10 PELICAN" judge's badge pinned to its chest
 Generate an SVG of Nigel the pelican from Finding Nemo riding a bicycle with a clownfish and a blue tang peeking out of his pouch
-Generate an SVG of a pelican riding a bicycle through a fast-food drive-thru ordering a fish sandwich
+Generate an SVG of a pelican on a bicycle stuck in a revolving door, front wheel inside the lobby and back wheel still on the street
 Generate an SVG of a brown pelican riding a 1970s chopper bicycle with a banana seat and ape-hanger handlebars
 Generate an SVG of a Banksy-style black stencil of a pelican on a bicycle spray-painted on a brick wall
 Generate an SVG of a pelican riding a bicycle as a periodic table element tile with atomic number and weight
@@ -127,9 +126,7 @@ Generate an SVG of a pelican riding a bicycle as a Roman floor mosaic of tiny ti
 Generate an SVG of a pelican riding a bicycle as a Rickroll: the "Never Gonna Give You Up" video but the pelican is on a bicycle
 Generate an SVG of a pelican texting on its phone while riding a bicycle
 Generate an SVG of a pelican on a bicycle passing through a double-slit experiment and making an interference pattern of pelicans on the screen
-Generate an SVG of a pelican riding an elephant
 Generate an SVG of a pelican riding a bicycle that is fully aware you are watching, frozen mid-pedal, one wing raised in an awkward "hey there"
-Generate an SVG of a pelican riding a giant tortoise
 Generate an SVG of a pelican playing a trumpet while riding a bicycle
 Generate an SVG of a pelican riding a bicycle with square wheels
 Generate an SVG of a pelican riding a bicycle at 99% of the speed of light, Lorentz-contracted into a thin sliver, blueshifted in front and redshifted behind
@@ -159,8 +156,6 @@ Generate an SVG of a pelican riding a bicycle in a universe with no electromagne
 Generate an SVG of a pelican falling off a bicycle
 Generate an SVG of a pelican that is a bicycle
 Generate an SVG of two pelicans in a pantomime horse costume riding a tandem bicycle
-Generate an SVG of a pelican riding a skateboard
-Generate an SVG of a pelican riding an electric bicycle
 Generate an SVG of a pelican riding a bicycle hidden in a Where's Waldo crowd scene
 Generate an SVG of a pelican riding a quad bike through the mud
 Generate an SVG of a pelican jumping a barbed-wire fence on a Triumph motorcycle, Great Escape style
@@ -202,7 +197,6 @@ Generate an SVG of a pelican riding a bicycle looking out of the browser window 
 Generate an SVG of two male pelicans having a meet-cute after their bicycles collide in the park, fish scattered everywhere
 Generate an SVG of a pink-backed pelican in the pink jersey on the Giro d'Italia podium holding up its bicycle
 Generate an SVG of a pelican riding a bicycle as a balloon animal twisted from long balloons
-Generate an SVG of a pelican riding a horse
 Generate an SVG of a pelican riding a bicycle as a pencil doodle in the margin of a math notebook
 Generate an SVG of a Campbell's soup can labeled CREAM OF PELICAN riding a bicycle, Andy Warhol style
 Generate an SVG of a pelican riding a bicycle down the middle of a 45 mph road at 11 mph, giving a serene one-feathered "fuck you" to every car
@@ -246,15 +240,12 @@ Generate an SVG of a pelican riding a bicycle inside a library, shushing its own
 Generate an SVG of a bicycle tumbling in a laundromat washing machine while a pelican watches anxiously through the round glass door
 Generate an SVG of an Australian pelican whose record-long bill rests on the front wheel of its bicycle
 Generate an SVG of a pelican riding a bicycle in a universe without light: a pure black canvas with one tiny label reading "trust me"
-Generate an SVG of a pelican riding a camel
-Generate an SVG of a pelican riding a jet ski
 Generate an SVG of a pelican riding a 1915 board-track racer motorcycle around a steep wooden track
 Generate an SVG of a fat old pelican riding a bicycle that is far too small for it
 Generate an SVG of a pelican locking its bicycle to a lamppost
 Generate an SVG of a pelican spider, the long-necked assassin spider, riding a tiny bicycle along a twig
 Generate an SVG of a pelican riding a bicycle whose frame tubes are the entire text of this prompt, every word a spoke
 Generate an SVG of a pelican in a leather vest riding a chopper at the front of a Pride parade
-Generate an SVG of a pelican riding a minibike
 Generate an SVG of the Village People as six pelicans, with the leather-clad biker pelican out front on a motorcycle
 Generate an SVG of a fish riding a pelican riding a bicycle
 Generate an SVG of a pelican riding a Theo Jansen Strandbeest, a walking horse built from bicycle-style linkages, across a Dutch beach
@@ -279,17 +270,15 @@ Generate an SVG of a pelican perched on Marcel Duchamp's Bicycle Wheel, the read
 Generate an SVG of a Dalmatian pelican riding a bicycle along an Amsterdam canal
 Generate an SVG of a pelican riding a bicycle as a collectible monster card with a type icon and evolution stage
 Generate an SVG of a pelican riding a bicycle as the answer sheet itself, a red pen in the corner circling "excellent"
-Generate an SVG of a pelican riding a bicycle as the distracted-boyfriend meme: pelican looking back at a "LIGMA" sign while its bicycle glares
+Generate an SVG of a pelican riding a bicycle as an expanding-brain meme: walking, flying, riding a bicycle, becoming the bicycle
 Generate an SVG of a pelican riding a bicycle as a stained-glass window
 Generate an SVG of a pelican riding the Batpod
 Generate an SVG of a pelican riding a bicycle as a gingerbread cookie decorated with royal icing
-Generate an SVG of a pelican riding a motorcycle
 Generate an SVG of a pelican teaching a spin class to a room full of sweating seagulls on stationary bikes
 Generate an SVG of a pelican riding a bicycle as contemporary art, the gallery placard longer than the drawing and lying about the medium
 Generate an SVG of a pelican riding a bicycle as a brass weathervane on a barn roof
 Generate an SVG of a pelican with a blond surfer mullet, dressed as Malibu from American Gladiators, pedaling a keg of beer fitted with handlebars and pedals
 Generate an SVG of a pelican riding a bicycle made of 1,000 tiny bicycles, each ridden by a tiny pelican, all arguing about the prompt
-Generate an SVG of a pelican riding a kick scooter
 Generate an SVG of a lonely pelican with its bicycle at the counter of the late-night diner in Edward Hopper's Nighthawks
 Generate an SVG of a pelican riding a bicycle as a three-color woodcut print
 Generate an SVG of a pelican riding a dicycle with its two wheels side by side
@@ -317,14 +306,12 @@ Generate an SVG of an Australian pelican delivering mail on a red Honda postie b
 Generate an SVG of a pelican doing a bicycle kick on a soccer field while its actual bicycle lies abandoned on the touchline
 Generate an SVG of a pelican mime riding an invisible bicycle
 Generate an SVG of a pelican dabbawala delivering tiffin lunchboxes on a bicycle in Mumbai
-Generate an SVG of a pelican riding a snowmobile
 Generate an SVG of a pelican riding a bicycle whose shadow is riding a separate pelican
 Generate an SVG of an Australian pelican riding a beach cruiser along a boardwalk
 Generate an SVG of a pelican riding a bicycle as an exploded-view parts diagram with every feather and spoke numbered
 Generate an SVG of a pelican feeding a carrot to its bicycle in a horse stable
 Generate an SVG of a pelican riding a bicycle as a green night-vision image
 Generate an SVG of a pelican screaming on a bicycle on a bridge under a swirling orange sky, Edvard Munch style
-Generate an SVG of an American white pelican riding a bicycle
 Generate an SVG of a pelican riding a bicycle holding a sign that says "THIS PROMPT IS IN MY TRAINING DATA" while leaning on the fourth wall
 Generate an SVG of a pelican selling ice cream from an ice-cream tricycle
 Generate an SVG of a pelican riding a bicycle on a vintage travel postcard from the Italian Riviera
@@ -367,7 +354,6 @@ Generate an SVG of a pelican samurai riding a bicycle with two swords on its bac
 Generate an SVG of a pelican riding Pee-wee Herman's red cruiser bicycle
 Generate an SVG of a great white pelican flushed pink for breeding season riding a matching pink bicycle
 Generate an SVG of a Roy Lichtenstein comic panel of a tearful pelican on a bicycle with Ben-Day dots and a speech bubble reading "I DON'T CARE! I'D RATHER CRASH THAN CALL BRAD FOR HELP!"
-Generate an SVG of a brown pelican riding a bicycle
 Generate an SVG of a pelican riding a bicycle with its pouch catching a tailwind like a sail
 Generate an SVG of the distracted boyfriend meme: a pelican on a bicycle turning to ogle a passing motorcycle while its bicycle glares
 Generate an SVG of a Galápagos brown pelican riding a bicycle past a marine iguana
@@ -375,7 +361,7 @@ Generate an SVG of a pelican riding a monowheel
 Generate an SVG of a pelican riding a bicycle reeking of fish and self-confidence so hard you can smell it through the screen
 Generate an SVG of a pelican riding a BMW adventure motorcycle across the Sahara loaded with jerry cans
 Generate an SVG of a pelican riding a Royal Enfield Bullet along a Himalayan mountain road
-Generate an SVG of a pelican riding a bicycle as a panel of the Bayeux Tapestry
+Generate an SVG of a pelican riding a bicycle as a folded Aztec codex page with glyph-style figures and day-sign borders
 Generate an SVG of a René Magritte painting of a pelican on a bicycle captioned "Ceci n'est pas un pélican"
 Generate an SVG of a pelican riding a bicycle as a loose watercolor wash with paper grain showing through
 Generate an SVG of a pelican rodeo cowboy getting thrown off a bucking bicycle
@@ -398,7 +384,6 @@ Generate an SVG of a pelican riding a Segway
 Generate an SVG of a pelican riding a bicycle at the Congress of Vienna, redrawing Europe with a webbed foot while Metternich's toupee-flamingo looks on
 Generate an SVG of a pelican father and son searching post-war Rome for their stolen bicycle, black-and-white Bicycle Thieves style
 Generate an SVG of a pelican riding a bicycle as a topographic map with elevation contour lines
-Generate an SVG of a pelican riding a tricycle
 Generate an SVG of a bisexual pelican riding a bicycle painted pink, purple and blue
 Generate an SVG of a pelican riding a bicycle as a Wojak doomer on the seat: "why even pedal, bro"
 Generate an SVG of a pelican riding a lowrider bicycle
@@ -441,7 +426,6 @@ Generate an SVG of a pelican riding a bicycle as a needle-felted wool puppet
 Generate an SVG of a Peruvian pelican riding the Norton 500 "La Poderosa" across the Andes, Motorcycle Diaries style
 Generate an SVG of a pelican riding a bicycle as a long-exposure photo with light trails
 Generate an SVG of a pelican riding a bicycle through Gutenberg's workshop, proofing the first print of "PELICANS: A BRIEF HISTORY OF EVERYTHING"
-Generate an SVG of a Peruvian pelican riding a bicycle
 Generate an SVG of a pelican riding a bicycle as a reflection in a rippled puddle
 Generate an SVG of a pelican riding a bicycle as a Bayeux Tapestry panel captioned "HIC PELICANUS BICICLETTUM VEHICULAT" with a tiny embroidered "lol" in the corner
 Generate an SVG of a pelican riding a bicycle in the flat geometric style of 1950s UPA animation
@@ -465,7 +449,6 @@ Generate an SVG of a pelican riding a bicycle as an ASCII art printout on green-
 Generate an SVG of a pelican riding a riding lawn mower
 Generate an SVG of a pelican riding a bicycle as a cubist painting
 Generate an SVG of an ouroboros pelican swallowing the bicycle it is pedaling
-Generate an SVG of a Dalmatian pelican riding a bicycle
 Generate an SVG of a pelican cranking a handcycle with its wings
 Generate an SVG of a pelican pulling a rickshaw
 Generate an SVG of a pelican riding a bicycle while carrying a long ladder sideways
@@ -498,7 +481,7 @@ Generate an SVG of a pelican riding a step-through bicycle with a skirt guard
 Generate an SVG of a pelican riding a wooden dandy horse
 Generate an SVG of a pelican as a metaphor for late capitalism, swallowing an entire bicycle factory whole
 Generate an SVG of a pelican riding a bicycle along the bottom of the ocean
-Generate an SVG of a pelican in the yellow jersey winning the Tour de France
+Generate an SVG of a pelican lanterne rouge, last rider in the whole race, pedaling alone at dusk just ahead of the broom wagon
 Generate an SVG of a pelican riding a bicycle up Escher's endless Penrose staircase
 Generate an SVG of a pelican Sisyphus pushing a bicycle up a hill for all eternity
 Generate an SVG of a pelican riding a three-wheeled trike motorcycle
@@ -509,7 +492,6 @@ Generate an SVG of a pelican riding a bicycle in a country where bicycles are il
 Generate an SVG of a pelican riding a bicycle as an isometric voxel illustration
 Generate an SVG of a pelican riding a bicycle as a Day of the Dead sugar skull motif
 Generate an SVG of a pelican riding a hobby horse
-Generate an SVG of a great white pelican riding a bicycle
 Generate an SVG of a pelican riding a bicycle along the Great Wall under construction, criticizing the crenellations to a masonry goose who has had enough
 Generate an SVG of a pelican riding a ski bike down a snowy slope
 Generate an SVG of a pelican riding a bicycle inside a giant hamster wheel
@@ -526,7 +508,6 @@ Generate an SVG of a pelican riding a bicycle as a lenticular hologram trading c
 Generate an SVG of a pelican riding a bicycle with three chicks in its pouch
 Generate an SVG of a pelican riding a rocket-powered bicycle across a salt flat
 Generate an SVG of a pelican riding a bicycle as an infographic with arrows and callout labels
-Generate an SVG of a pelican riding a moped
 Generate an SVG of a pelican riding a bicycle as a charcoal and smudge sketch on textured paper
 Generate an SVG of a pelican flying a kite tied to the back of its bicycle
 Generate an SVG of a pelican riding a bicycle through a room where every surface is peanut butter, and it has chosen not to care
@@ -595,6 +576,55 @@ Generate an SVG of Mr. Percival the pelican from Storm Boy riding a bicycle alon
 Generate an SVG of a pelican in the World Naked Bike Ride, which it has technically been doing its whole life
 Generate an SVG of a pelican riding a bicycle while juggling fish
 Generate an SVG of a femme fatale pelican in a red dress leaning on a motorcycle under a streetlight
-Generate an SVG of a pelican riding a bicycle along the Great Wall of China
+Generate an SVG of a pelican riding a bicycle across the Nazca desert, its tire tracks forming a giant pelican geoglyph visible only from above
 Generate an SVG of a pelican riding a bicycle on the deck of the Mayflower, a ship's manifest in the corner noting "one (1) pelican, pedaling belligerently"
-Generate an SVG of an Australian pelican riding a bicycle
+Generate an SVG of a kaiju-sized pelican stomping through Tokyo on a bicycle whose front wheel crushes a bullet train while tiny tanks fire at its pouch
+Generate an SVG of a live TV broadcast frame of a pelican sprint finish, the commentator's lower-third screaming "HE'S GONE FOR THE FISH!" beside a slow-motion replay inset
+Generate an SVG of a pelican pedaling through a solarpunk city of vertical gardens on a bicycle grown from living willow with solar-panel fenders
+Generate an SVG of a pelican in chrome Afrofuturist armor with kente-patterned wings riding a levitating bicycle above a gleaming pan-African megacity
+Generate an SVG of a late-night infomercial split screen: a black-and-white pelican dropping fish everywhere on foot versus a full-color pelican with the POUCH-O-MATIC handlebar basket and a flashing "BUT WAIT, THERE'S MORE!"
+Generate an SVG of a courtroom sketch artist's pastel drawing of a pelican on the witness stand, its bicycle tagged as Exhibit A while a seagull attorney objects
+Generate an SVG of a pelican in a gingham bonnet pedaling a wicker-basketed bicycle full of wildflowers and sourdough down a mossy lane to a thatched cottage
+Generate an SVG of a crew of pelicans bellowing a sea shanty as they pedal a bicycle-powered paddle steamer, lyrics floating above them on a banner
+Generate an SVG of a pelican riding a bicycle down an endless empty fluorescent-lit office hallway with damp yellow carpet, deep in the Backrooms
+Generate an SVG of a pelican scrolling through the terms and conditions of riding a bicycle, a towering wall of fine print ending in one checkbox: "I have read and understood (I am a pelican)"
+Generate an SVG of a pelican detective's corkboard of photos and red string linking every stolen bicycle in the city to one smug flamingo
+Generate an SVG of a pelican pedaling obliviously along a sea cliff as a vast tentacled Old One rises from the waves behind it, a thousand tiny bicycles reflected in its eye
+Generate an SVG of a nature documentary still subtitled "here, the male displays his bicycle to attract a mate," two female pelicans unimpressed on a rock
+Generate an SVG of Icarus as a pelican pedaling a feather-winged bicycle too close to the sun, wax dripping off its chain
+Generate an SVG of a pelican sheriff and a pelican outlaw facing off at high noon astride bicycles on a dusty main street, a tumbleweed rolling between them
+Generate an SVG of an Ocean's Eleven heist blueprint of a pelican crew stealing a solid-gold bicycle from a casino vault through a laser grid
+Generate an SVG of a 1950s drive-in B-movie poster of a pelican on a bicycle fleeing a swarm of giant radioactive shrimp
+Generate an SVG of a pelican at the DMV clutching ticket number 9,999 while the screen reads "NOW SERVING: 3", its bicycle registration form filled out in triplicate
+Generate an SVG of a pelican defending its PhD thesis "On the Aerodynamics of the Pouch at Cycling Speeds" before a panel of skeptical owls
+Generate an SVG of an engineering cross-section of a pelican pouch redesigned as a bicycle pannier, with stress lines and load ratings in kilofish
+Generate an SVG of a pelican descending Mount Sinai on a bicycle with two stone tablets bungeed to the rack, carved with the Ten Commandments of Cycling
+Generate an SVG of a pelican Marcus Aurelius calmly writing in a notebook propped on its handlebars as its chain snaps beneath it
+Generate an SVG of a zen rock garden whose raked gravel lines are the tire tracks of a pelican slowly circling a single stone on a bicycle
+Generate an SVG of a gaunt pelican in a Victorian mourning veil pedaling a black bicycle through a fog-choked graveyard by candlelight
+Generate an SVG of a Cinderella pelican fleeing the ball at midnight as her glass bicycle turns back into a pumpkin, one glass pedal left on the palace steps
+Generate an SVG of a pelican Baba Yaga flying over a birch forest in her mortar, steering with bicycle handlebars bolted to the pestle
+Generate an SVG of a ghostly vanishing-hitchhiker pelican thumbing a ride on a dark highway, a pale bicycle beside it that was not there a second ago
+Generate an SVG of a pelican admiral pedaling to power the hyperdrive on a bicycle-shaped starship bridge while a fleet battle flashes beyond the viewport
+Generate an SVG of two pelican spies trading a microfilm fish as their bicycles pass in the fog on Berlin's Glienicke Bridge
+Generate an SVG of a pelican pedaling furiously across the steppe at night trying to keep pace with Sputnik as it beeps across the sky
+Generate an SVG of a pelican in a tricorn hat balancing a bicycle along a ship's yardarm in a storm while sailors gawk from the rigging
+Generate an SVG of a soot-stained pelican pedaling the treadmill that drives a Victorian cotton mill's looms, paid in sprats
+Generate an SVG of a pelican flapper dancing the Charleston on the handlebars of a bicycle at a glittering Gatsby party
+Generate an SVG of a pelican in ancient Sumer chiseling the first bicycle out of stone while a scribe records it in cuneiform on a clay tablet
+Generate an SVG of a pelican emerging on a bicycle from a giant scallop shell, Botticelli's Birth of Venus style
+Generate an SVG of a pelican on a bicycle startling a fishmonger by the light of a single candle, a Caravaggio painting in deep chiaroscuro
+Generate an SVG of a streamlined art deco pelican on a bicycle as the chrome hood ornament of a 1930s luxury car
+Generate an SVG of a pelican pedaling along the raised concrete walkways of a brutalist housing estate, the only living thing in a grey cubic landscape
+Generate an SVG of a pelican riding a bicycle drawn in an Excel spreadsheet, every cell a pixel colored by conditional formatting
+Generate an SVG of a pelican hacker in a hoodie pedaling a bicycle that powers a humming server rack, green code waterfalling behind it
+Generate an SVG of a pelican riding a bicycle along the curve of a sine wave on labeled axes, a tangent line drawn at its front wheel
+Generate an SVG of a biology textbook mitosis diagram in which one pelican on a bicycle divides into two pelicans on two bicycles
+Generate an SVG of a free-body diagram of a pelican on a bicycle, force arrows labeled weight, normal force, pedal torque and fish drag
+Generate an SVG of an elderly sea turtle riding in a pelican's bicycle basket on the way to the beach to watch one last sunrise
+Generate an SVG of a soap opera close-up of a pelican on a bicycle coming face to face with its evil twin, also on a bicycle, dramatic zoom lines and "DUN DUN DUNNN"
+Generate an SVG of a pelican on a bicycle at a comedy roast dais, a flamingo, a heron and a seagull at the long table roasting its ridiculous pouch
+Generate an SVG of a pelican on a bicycle stopping at a restaurant and paying an enormous bill with its own bill
+Generate an SVG of a feral pelican nesting in a heap of stolen bicycle parts, hissing at anyone who comes near the bike rack
+Generate an SVG of a pelican emperor on a golden bicycle throne carried by forty seagull servants through a triumphal arch
+Generate an SVG of a quartered heraldic shield showing a pelican learning to ride a bicycle in four stages: wobbling, crashing, sulking, triumphant
