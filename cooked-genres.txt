@@ -8,3 +8,8 @@ meta
 vulgar
 smug
 menacing
+tragedy
+melodrama
+soap opera
+folk tale
+epic poem

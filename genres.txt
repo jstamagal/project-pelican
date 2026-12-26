@@ -22,12 +22,7 @@ high fantasy
 fairy tale
 gothic
 heist
-melodrama
-soap opera
-tragedy
-epic poem
 mythological
-folk tale
 urban legend
 true crime
 nature documentary
@@ -108,3 +103,13 @@ picaresque
 tableau vivant
 wimmelbilder
 grand guignol
+biopunk
+raygun gothic
+tropical gothic
+mockumentary
+silent film
+retro-futurism
+weird west
+kitchen sink realism
+climate fiction
+illuminated manuscript
