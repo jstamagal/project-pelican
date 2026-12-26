@@ -48,3 +48,8 @@ self-referential
 bronze age
 engineering blueprint
 cubist
+legalese
+oral history
+stoic
+industrial revolution
+victorian

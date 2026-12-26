@@ -25,18 +25,14 @@ baroque
 brutalist
 classical antiquity
 age of sail
-victorian
-industrial revolution
 roaring twenties
 cold war
 space race
 existential
 nihilist
-stoic
 zen
 recursive
 bureaucratic
-legalese
 technical manual
 propaganda
 tabloid
@@ -93,7 +89,6 @@ haiku
 underground comix
 sports manga
 police procedural
-oral history
 diorama
 paper engineering
 tattoo flash
@@ -148,3 +143,13 @@ customer support
 bullet hell
 telethon
 geological survey
+isekai
+magical girl
+mecha
+time loop
+spirit photography
+roadside attraction
+tabletop wargame
+survival horror
+stage magic
+county fair
