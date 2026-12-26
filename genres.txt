@@ -24,7 +24,6 @@ roaring twenties
 cold war
 space race
 bureaucratic
-technical manual
 propaganda
 tabloid
 scripture
@@ -71,14 +70,12 @@ carnival sideshow
 puppet theater
 tapestry
 knitting pattern
-weather report
 cookbook recipe
 emergency broadcast
 haiku
 underground comix
 sports manga
 police procedural
-diorama
 paper engineering
 tattoo flash
 radio drama
@@ -139,8 +136,6 @@ survival horror
 stage magic
 county fair
 superhero comic
-activity book
-board game
 medical drama
 hagiography
 yokai folklore
@@ -168,3 +163,13 @@ glassblowing
 volcanology
 museum audio guide
 night market
+dog show
+lighthouse keeping
+bomb disposal
+witch trial
+cave diving
+miniature golf
+zookeeping
+campanology
+hostage negotiation
+sleeper train

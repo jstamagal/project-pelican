@@ -68,3 +68,8 @@ nihilist
 zen
 recursive
 cursed
+activity book
+board game
+diorama
+weather report
+technical manual
