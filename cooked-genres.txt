@@ -23,3 +23,8 @@ corporate
 academic
 advertising
 retro-futurism
+tongue in cheek
+satirical
+parody
+wholesome
+grandiose

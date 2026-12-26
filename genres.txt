@@ -1,8 +1,5 @@
 4th wall breaking
 history nerd
-tongue in cheek
-satirical
-parody
 gallows humor
 gross-out
 roast
@@ -68,10 +65,8 @@ retrocomputing
 glitch
 ai self-aware
 impossible geometry
-wholesome
 melancholy
 paranoid
-grandiose
 feral
 cursed
 sports commentary
@@ -123,3 +118,13 @@ diorama
 paper engineering
 tattoo flash
 radio drama
+ukiyo-e
+bauhaus
+wuxia
+screwball comedy
+magical realism
+polar expedition
+game show
+auction catalog
+nautical chart
+claymation
