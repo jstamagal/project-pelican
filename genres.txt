@@ -18,14 +18,11 @@ urban legend
 true crime
 nature documentary
 monster movie
-cubist
 surrealist
 art deco
 pop art
 baroque
 brutalist
-cave painting
-bronze age
 classical antiquity
 age of sail
 victorian
@@ -38,7 +35,6 @@ nihilist
 stoic
 zen
 recursive
-self-referential
 bureaucratic
 legalese
 technical manual
@@ -48,7 +44,6 @@ scripture
 conspiracy theory
 mad science
 math nerd
-engineering blueprint
 hacker culture
 retrocomputing
 glitch
@@ -143,3 +138,13 @@ optical illusion
 air traffic control
 competitive eating
 mountaineering
+point-and-click adventure
+dating sim
+fashion runway
+accident investigation
+paleontology
+bedtime story
+customer support
+bullet hell
+telethon
+geological survey
