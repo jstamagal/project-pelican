@@ -5,11 +5,8 @@ roast
 shitposting
 cosmic horror
 film noir
-western
 cyberpunk
 post-apocalyptic
-space opera
-high fantasy
 fairy tale
 gothic
 heist
@@ -20,10 +17,8 @@ nature documentary
 monster movie
 surrealist
 art deco
-pop art
 baroque
 brutalist
-classical antiquity
 age of sail
 roaring twenties
 cold war
@@ -158,3 +153,13 @@ regency romance
 grand opera
 home renovation
 road movie
+slasher film
+body horror
+reality television
+taxidermy
+cryptozoology
+art restoration
+workplace safety
+parliamentary procedure
+pirate radio
+demolition derby
