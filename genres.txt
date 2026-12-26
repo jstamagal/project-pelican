@@ -12,9 +12,7 @@ true crime
 nature documentary
 monster movie
 age of sail
-roaring twenties
 cold war
-space race
 bureaucratic
 tabloid
 scripture
@@ -166,7 +164,6 @@ neighborhood watch
 roller derby
 grimoire
 exorcism
-theme park
 lost media
 smokejumping
 sheepdog trials
@@ -179,7 +176,6 @@ tea ceremony
 stained glass
 ballet
 sitcom
-air show
 topiary
 alpine rescue
 one-star review
@@ -204,7 +200,16 @@ curse tablet
 stunt work
 tide pooling
 pachinko
-roadworks
 snake oil
 orchestra rehearsal
 diplomatic summit
+veterinary clinic
+couples therapy
+fine dining
+plumbing
+customs inspection
+kindergarten
+wine tasting
+pawnshop
+emergency dispatch
+fishmongery
