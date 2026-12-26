@@ -1,6 +1,5 @@
 gallows humor
 gross-out
-roast
 cosmic horror
 film noir
 fairy tale
@@ -13,10 +12,8 @@ age of sail
 cold war
 conspiracy theory
 mad science
-math nerd
 retrocomputing
 impossible geometry
-feral
 heraldry
 kaiju
 solarpunk
@@ -167,7 +164,6 @@ jousting
 tea ceremony
 stained glass
 ballet
-sitcom
 topiary
 alpine rescue
 one-star review
@@ -216,10 +212,19 @@ ice harvesting
 sword swallowing
 lepidoptery
 cryptography
-laundromat
 bonsai
 mime
 fencing
 bodybuilding
 kinetic sculpture
 glaciology
+metrology
+synchronized swimming
+soapbox derby
+dowsing
+giant vegetable growing
+thatching
+millinery
+stenography
+sheep shearing
+upholstery
