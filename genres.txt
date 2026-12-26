@@ -28,7 +28,6 @@ art deco
 pop art
 psychedelic
 baroque
-minimalist
 maximalist
 brutalist
 cave painting
@@ -54,10 +53,7 @@ dreamlike
 ritualistic
 bureaucratic
 legalese
-corporate
-academic
 technical manual
-advertising
 propaganda
 tabloid
 scripture
@@ -103,7 +99,6 @@ raygun gothic
 tropical gothic
 mockumentary
 silent film
-retro-futurism
 weird west
 kitchen sink realism
 climate fiction
@@ -118,3 +113,13 @@ weather report
 cookbook recipe
 emergency broadcast
 haiku
+underground comix
+sports manga
+police procedural
+oral history
+architectural rendering
+travel brochure
+diorama
+paper engineering
+tattoo flash
+radio drama

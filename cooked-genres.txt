@@ -18,3 +18,8 @@ deadpan
 slapstick
 wordplay
 innuendo
+minimalist
+corporate
+academic
+advertising
+retro-futurism
