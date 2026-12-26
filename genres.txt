@@ -47,7 +47,6 @@ ai self-aware
 impossible geometry
 feral
 cursed
-sports commentary
 heraldry
 kaiju
 solarpunk
@@ -118,9 +117,7 @@ tokusatsu
 folk horror
 speculative evolution
 horology
-numismatics
 found footage
-wayfinding signage
 nuclear semiotics
 demoscene
 dada
@@ -139,10 +136,8 @@ fashion runway
 accident investigation
 paleontology
 bedtime story
-customer support
 bullet hell
 telethon
-geological survey
 isekai
 magical girl
 mecha
@@ -153,3 +148,13 @@ tabletop wargame
 survival horror
 stage magic
 county fair
+superhero comic
+activity book
+board game
+medical drama
+hagiography
+yokai folklore
+regency romance
+grand opera
+home renovation
+road movie
