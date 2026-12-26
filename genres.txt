@@ -1,7 +1,4 @@
 absurd
-meta
-vulgar
-in your face
 4th wall breaking
 history nerd
 tongue in cheek
@@ -86,9 +83,7 @@ glitch
 ai self-aware
 impossible geometry
 wholesome
-menacing
 melancholy
-smug
 paranoid
 grandiose
 feral
@@ -103,3 +98,13 @@ courtroom drama
 cottagecore
 sea shanty
 liminal space
+dieselpunk
+art nouveau
+penny dreadful
+giallo
+whodunnit
+gonzo journalism
+picaresque
+tableau vivant
+wimmelbilder
+grand guignol
