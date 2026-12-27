@@ -185,7 +185,6 @@ wine tasting
 pawnshop
 emergency dispatch
 fishmongery
-piano tuning
 storm chasing
 philately
 type specimen
@@ -210,14 +209,12 @@ dowsing
 giant vegetable growing
 sheep shearing
 lion taming
-sign painting
 dumpster diving
 yodeling
 parkour
 gondoliering
 wedding planning
 ski jumping
-perfumery
 bullfighting
 trapeze
 morris dancing
@@ -236,9 +233,7 @@ clockwork automata
 origami
 sumo wrestling
 myrmecology
-farriery
 submarine warfare
-pickling
 telephone exchange
 ice sculpting
 curling
@@ -253,3 +248,13 @@ shipbreaking
 crop dusting
 beachcombing
 ice road trucking
+motorsport pit stop
+urban exploration
+historical reenactment
+fan convention
+hot spring bathing
+marching band
+wildlife rehabilitation
+casino
+cryonics
+cruise ship
