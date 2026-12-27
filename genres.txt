@@ -73,7 +73,6 @@ demoscene
 dada
 alchemy
 trompe-l'oeil
-insurance claim
 etiquette guide
 tall tale
 optical illusion
@@ -107,7 +106,6 @@ body horror
 taxidermy
 cryptozoology
 art restoration
-workplace safety
 parliamentary procedure
 pirate radio
 demolition derby
@@ -158,7 +156,6 @@ topiary
 alpine rescue
 one-star review
 flat-pack assembly
-tax audit
 air guitar
 first contact
 training montage
@@ -184,7 +181,6 @@ diplomatic summit
 veterinary clinic
 couples therapy
 fine dining
-customs inspection
 wine tasting
 pawnshop
 emergency dispatch
@@ -220,7 +216,6 @@ yodeling
 parkour
 gondoliering
 wedding planning
-debt collection
 ski jumping
 perfumery
 bullfighting
@@ -248,3 +243,13 @@ telephone exchange
 ice sculpting
 curling
 escapology
+worm charming
+extreme ironing
+chainsaw carving
+canal boating
+pinball
+sausage making
+shipbreaking
+crop dusting
+beachcombing
+ice road trucking
