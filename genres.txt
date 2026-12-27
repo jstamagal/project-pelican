@@ -177,7 +177,6 @@ snake oil
 orchestra rehearsal
 diplomatic summit
 couples therapy
-wine tasting
 pawnshop
 fishmongery
 storm chasing
@@ -200,7 +199,6 @@ synchronized swimming
 soapbox derby
 dowsing
 giant vegetable growing
-sheep shearing
 lion taming
 dumpster diving
 yodeling
@@ -255,7 +253,6 @@ dry stone walling
 quicksand rescue
 tiki bar
 zorbing
-cattle auction
 vexillology
 barnstorming
 norse saga
@@ -278,8 +275,16 @@ funambulism
 avalanche control
 neon bending
 undersea cable repair
-lost property office
-census taking
 sleep science
 planetarium show
 knife grinding
+polygraph testing
+dance marathon
+model railroading
+court jester
+chariot racing
+zeppelin travel
+mummification
+flea circus
+witness protection
+quarantine
