@@ -138,7 +138,6 @@ grimoire
 exorcism
 smokejumping
 sheepdog trials
-karaoke night
 cheesemaking
 prison break
 beauty pageant
@@ -149,7 +148,6 @@ ballet
 topiary
 alpine rescue
 one-star review
-flat-pack assembly
 air guitar
 first contact
 training montage
@@ -273,7 +271,6 @@ neon bending
 undersea cable repair
 sleep science
 planetarium show
-knife grinding
 polygraph testing
 dance marathon
 model railroading
@@ -289,7 +286,15 @@ apothecary
 dog sledding
 big wave surfing
 tunnel boring
-ten-pin bowling
 chess tournament
-moving day
 scarecrow festival
+byzantine mosaic
+persian miniature
+mutiny
+labor strike
+stock market panic
+product recall
+ice age megafauna
+carnivorous plants
+department store santa
+trading cards
