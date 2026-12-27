@@ -4,7 +4,6 @@ film noir
 fairy tale
 heist
 urban legend
-true crime
 nature documentary
 monster movie
 age of sail
@@ -81,7 +80,6 @@ accident investigation
 paleontology
 bedtime story
 bullet hell
-telethon
 isekai
 magical girl
 mecha
@@ -96,7 +94,6 @@ hagiography
 yokai folklore
 regency romance
 grand opera
-road movie
 slasher film
 body horror
 taxidermy
@@ -280,7 +277,6 @@ zeppelin travel
 mummification
 flea circus
 witness protection
-pottery
 bookbinding
 apothecary
 dog sledding
@@ -297,4 +293,13 @@ product recall
 ice age megafauna
 carnivorous plants
 department store santa
-trading cards
+sericulture
+salt mining
+log driving
+noodle pulling
+automat
+lightning rods
+domino toppling
+rover mission
+coral spawning
+hedge laying
