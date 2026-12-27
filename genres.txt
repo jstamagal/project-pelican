@@ -37,13 +37,9 @@ botanical illustration
 carnival sideshow
 puppet theater
 tapestry
-knitting pattern
-cookbook recipe
 emergency broadcast
 sports manga
-police procedural
 tattoo flash
-radio drama
 ukiyo-e
 bauhaus
 wuxia
@@ -287,4 +283,13 @@ zeppelin travel
 mummification
 flea circus
 witness protection
-quarantine
+pottery
+bookbinding
+apothecary
+dog sledding
+big wave surfing
+tunnel boring
+ten-pin bowling
+chess tournament
+moving day
+scarecrow festival
