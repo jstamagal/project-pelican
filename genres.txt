@@ -1,5 +1,4 @@
 gallows humor
-gross-out
 cosmic horror
 film noir
 fairy tale
@@ -10,7 +9,6 @@ nature documentary
 monster movie
 age of sail
 cold war
-conspiracy theory
 mad science
 retrocomputing
 impossible geometry
@@ -18,7 +16,6 @@ heraldry
 kaiju
 solarpunk
 afrofuturism
-infomercial
 courtroom drama
 sea shanty
 liminal space
@@ -62,7 +59,6 @@ commedia dell'arte
 vaudeville
 pro wrestling
 disaster movie
-self-help
 scrimshaw
 cyanotype
 seed catalog
@@ -133,7 +129,6 @@ campanology
 hostage negotiation
 sleeper train
 speedrunning
-unboxing video
 pyrotechnics
 perpetual motion
 obituary
@@ -243,3 +238,13 @@ phone phreaking
 chimney sweeping
 hot air ballooning
 clockwork automata
+origami
+sumo wrestling
+myrmecology
+farriery
+submarine warfare
+pickling
+telephone exchange
+ice sculpting
+curling
+escapology
