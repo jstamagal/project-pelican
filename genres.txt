@@ -135,13 +135,11 @@ ghost tour
 heavy metal album art
 micronation
 escape room
-multi-level marketing
 kamishibai
 neighborhood watch
 roller derby
 grimoire
 exorcism
-lost media
 smokejumping
 sheepdog trials
 karaoke night
@@ -183,7 +181,6 @@ wine tasting
 pawnshop
 fishmongery
 storm chasing
-philately
 type specimen
 figure skating
 dog grooming
@@ -199,7 +196,6 @@ mime
 fencing
 bodybuilding
 kinetic sculpture
-glaciology
 synchronized swimming
 soapbox derby
 dowsing
@@ -264,7 +260,6 @@ tiki bar
 zorbing
 cattle auction
 vexillology
-seismology
 barnstorming
 norse saga
 arthurian romance
@@ -273,3 +268,13 @@ cobbling
 cheerleading
 breakdancing
 soda fountain
+animatronics
+gargoyle carving
+gold rush
+parade float building
+siege engineering
+kabuki
+lifeguard patrol
+pneumatic post
+shadowgraphy
+drive-through window
